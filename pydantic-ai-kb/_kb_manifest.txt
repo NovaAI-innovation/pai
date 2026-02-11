@@ -1,0 +1,19 @@
+﻿RepoUrl: https://github.com/pydantic/pydantic-ai.git
+Ref: main
+Included:
+  - README.md
+  - pyproject.toml
+  - LICENSE
+  - docs/
+  - examples/
+  - pydantic_ai_slim/pydantic_ai/
+  - pydantic_graph/
+
+Sparse patterns:
+  /README.md
+  /pyproject.toml
+  /LICENSE
+  /docs/**
+  /examples/**
+  /pydantic_ai_slim/pydantic_ai/**
+  /pydantic_graph/**
